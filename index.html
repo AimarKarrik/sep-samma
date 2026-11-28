@@ -1,93 +1,80 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style/style.css" />
-    <script src="js/dropdown.js"></script>
-    <title>Tudengi kokaraamat</title>
-  </head>
-  <body>
-    <nav>
-      <h1 class="logo">Tudengi kokaraamat</h1>
-      <a class="about">Meist</a>
-    </nav>
-    <section>
-      <div class="container">
-        <div class="filter-container">
-          <div class="filter-category">
-            <p class="filter-title">
-              Allergeenid
-              <img class="arrow" src="images/arrow.svg" />
-            </p>
-            <div class="filter-list">
-              <div class="filter-item">
-                <input type="checkbox" name="filter" id="" />
-                <p>Pähklid</p>
-              </div>
-              <div class="filter-item">
-                <input type="checkbox" name="filter" id="" />
-                <p>Laktoos</p>
-              </div>
-              <div class="filter-item">
-                <input type="checkbox" name="filter" id="" />
-                <p>Sidrun</p>
-              </div>
-              <div class="filter-item">
-                <input type="checkbox" name="filter" id="" />
-                <p>Kala</p>
-              </div>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="style/style.css" />
+        <script src="js/dropdown.js"></script>
+        <script src="js/renderRecepies.js"></script>
+        <title>Tudengi kokaraamat</title>
+    </head>
+    <body>
+        <nav>
+            <h1 class="logo">Tudengi kokaraamat</h1>
+            <a class="about">Meist</a>
+        </nav>
+        <section>
+            <div class="container">
+                <div class="filter-container">
+                    <div class="filter-category">
+                        <p class="filter-title">
+                            Allergeenid
+                            <img class="arrow" src="images/arrow.svg" />
+                        </p>
+                        <div class="filter-list">
+                            <div class="filter-item">
+                                <input type="checkbox" name="filter" id="" />
+                                <p>Pähklid</p>
+                            </div>
+                            <div class="filter-item">
+                                <input type="checkbox" name="filter" id="" />
+                                <p>Laktoos</p>
+                            </div>
+                            <div class="filter-item">
+                                <input type="checkbox" name="filter" id="" />
+                                <p>Sidrun</p>
+                            </div>
+                            <div class="filter-item">
+                                <input type="checkbox" name="filter" id="" />
+                                <p>Kala</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="filter-category">
+                        <p class="filter-title">
+                            Tööriistad
+                            <img class="arrow" src="images/arrow.svg" />
+                        </p>
+                        <div class="filter-list">
+                            <div class="filter-item">
+                                <input type="checkbox" name="filter" id="" />
+                                <p>Pott</p>
+                            </div>
+                            <div class="filter-item">
+                                <input type="checkbox" name="filter" id="" />
+                                <p>Pann</p>
+                            </div>
+                            <div class="filter-item">
+                                <input type="checkbox" name="filter" id="" />
+                                <p>Ahi</p>
+                            </div>
+                            <div class="filter-item">
+                                <input type="checkbox" name="filter" id="" />
+                                <p>Fritüür</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="category-container" class="category-container"></div>
             </div>
-          </div>
-          <div class="filter-category">
-            <p class="filter-title">
-              Tööriistad
-              <img class="arrow" src="images/arrow.svg" />
-            </p>
-            <div class="filter-list">
-              <div class="filter-item">
-                <input type="checkbox" name="filter" id="" />
-                <p>Pott</p>
-              </div>
-              <div class="filter-item">
-                <input type="checkbox" name="filter" id="" />
-                <p>Pann</p>
-              </div>
-              <div class="filter-item">
-                <input type="checkbox" name="filter" id="" />
-                <p>Ahi</p>
-              </div>
-              <div class="filter-item">
-                <input type="checkbox" name="filter" id="" />
-                <p>Fritüür</p>
-              </div>
+        </section>
+        <footer>
+            <h3>Tudengi kokaraamat - Tiim Samma</h3>
+            <div class="team-members">
+                <p>Aimar Karrik</p>
+                <p>Ain August Talts</p>
+                <p>Kaur Jürgenson</p>
             </div>
-          </div>
-        </div>
-        <div class="category-container">
-          <div class="category">
-            <h3>Riis</h3>
-            <div class="category-list">
-              <div class="category-item">
-                <div class="image-placeholder">placeholder</div>
-                <p class="recepie-title">Retsepti pealkiri</p>
-                <p class="recepie-description">
-                  Retsepti lühikirjeldus lorem ipsum dolor sit amet consectetur
-                  adipiscing elit
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <footer>
-      <h3>Tudengi kokaraamat - Tiim Samma</h3>
-      <div class="team-members">
-        <p>Aimar Karrik</p>
-        <p>Ain August Talts</p>
-        <p>Kaur Jürgenson</p>
-      </div>
-    </footer>
-  </body>
+        </footer>
+    </body>
 </html>
