@@ -63,6 +63,7 @@ nav .random {
   font-weight: 600;
   color: var(--text-main);
 }
+
 nav .random:hover {
   background-color: var(--secondary);
   color: var(--white);
@@ -78,6 +79,12 @@ section div.container {
   padding: 0 1rem;
 }
 
+@media screen and (max-width: 992px) {
+  section div.container {
+    flex-direction: column;
+  }
+}
+
 /* Filter Container */
 .filter-container {
   width: 16rem;
@@ -86,6 +93,13 @@ section div.container {
   border-radius: 15px;
   background-color: var(--secondary);
 }
+
+@media screen and (max-width: 992px) {
+  .filter-container {
+    width: 100%;
+  }
+}
+
 .filter-category {
   display: flex;
   flex-direction: column;
@@ -102,9 +116,24 @@ section div.container {
   border-bottom: 2px var(--white) solid;
   border-top: 2px var(--white) solid;
 }
+
 .filter-title:first-child {
   border-top: none;
 }
+
+.filter-list {
+  display: flex;
+  flex-direction: column;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease-in;
+}
+
+.filter-list.show {
+  max-height: 250px;
+  transition: max-height 0.5s ease-out;
+}
+
 
 .filter-item {
   display: flex;
@@ -121,7 +150,15 @@ section div.container {
 
 .arrow {
   margin-left: auto;
-  font-size: 1rem;
+  height: 1.5rem;
+  width: 1.5rem;
+  rotate: -90deg;
+  transition: rotate 0.25s ease-in;
+}
+
+.filter-category:has(.filter-list.show) .arrow {
+  rotate: 90deg;
+  transition: rotate 0.25s ease-in;
 }
 
 /* Filter Container end */
@@ -179,6 +216,7 @@ section div.container {
 
   overflow: clip;
 }
+
 /* Category Item Card end */
 /* Category Container end */
 
@@ -194,6 +232,7 @@ footer {
   background-color: var(--secondary);
   color: var(--white);
 }
+
 footer .team-members {
   display: flex;
   flex-direction: row;
