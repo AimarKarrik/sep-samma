@@ -232,3 +232,13 @@ const data = {
 export function getAllRecipes() {
     return data
 }
+
+export function getRecipeById(id) {
+    for (let [category, recipes] of Object.entries(data)) {
+        for (let x of recipes) {
+            if (x.id === id) {
+                return x
+            }
+        }
+    }
+}
