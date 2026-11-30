@@ -8,9 +8,9 @@ Aimar Karrik, Ain August Talts, Kaur Jürgenson
 
 ### Tööde jaotus
 
-Aimar - Retsepti list ja js
-Ain - Detail vaade, retseptid
-Kaur - Koduleht, retseptid
+-Aimar - Retsepti list ja js
+-Ain - Detail vaade, retseptid
+-Kaur - Koduleht, retseptid
 
 Vajadusel aitasime ja jagasime tööd ka üksteise vahel
 
@@ -21,14 +21,10 @@ Tiim samma valis veebileheks teha tudengi kokaraamatu. Tudengitel sageli ei ole 
 ### Funktsionaalsus
 
 - Nimi
-- Seletus (nice to have)
+- Koostisosad
 - Juhend
-- Vajalikude vahendite filter
-- Allergeenid / mitte meeldivad toidud
-- Random nupp (nice to have)
-- Lemmikud retseptid (nice to have)
-- Pildid (nice to have)
-
+- Pildid
+  
 ### Lehed
 
 - Retsepti list
