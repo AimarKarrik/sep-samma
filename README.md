@@ -6,6 +6,14 @@ Sissejuhatus erialasse veebilehe projekti tiim samma repo.
 
 Aimar Karrik, Ain August Talts, Kaur Jürgenson
 
+### Tööde jaotus
+
+Aimar - Retsepti list ja js
+Ain - Detail vaade, retseptid
+Kaur - Koduleht, retseptid
+
+Vajadusel aitasime ja jagasime tööd ka üksteise vahel
+
 ### Lehe selgitus
 
 Tiim samma valis veebileheks teha tudengi kokaraamatu. Tudengitel sageli ei ole palju aega ja raha, seega siia kokaraamatusse soovime koguda retsepte, mis sobivad nende tingimustega.
