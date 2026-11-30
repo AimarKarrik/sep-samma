@@ -16,7 +16,7 @@ function renderCategory() {
 function renderRecipes(recipes) {
     var rendered = ``;
     for (let x of recipes) {
-        rendered += `<div class="category-item" data-rid="${x.id}"><div class="image-placeholder">placeholder</div><p class="recepie-title">${x["name"]}</p><p class="recepie-description">${x["short_description"]}</p></div>`;
+        rendered += `<div class="category-item" data-rid="${x.id}"><div class="image-placeholder"><img src="${x.image}" alt="${x.name}"></div><p class="recepie-title">${x["name"]}</p><p class="recepie-description">${x["short_description"]}</p></div>`;
     }
     return rendered;
 }
