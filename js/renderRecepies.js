@@ -30,7 +30,7 @@ function addClickListeners() {
     recipeCardElements.forEach((item) => {
         console.log(item)
         item.addEventListener('click', (event) => {
-            window.location.replace(`${origin}/~karrik/samma/detail.html?rid=${item.dataset.rid}`);
+            window.location.assign(`${origin}/~karrik/samma/detail.html?rid=${item.dataset.rid}`);
         })
     });
 }
