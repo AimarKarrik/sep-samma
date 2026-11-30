@@ -28,7 +28,6 @@ function addClickListeners() {
     const origin = window.location.origin
     const recipeCardElements = document.querySelectorAll("div.category-item");
     recipeCardElements.forEach((item) => {
-        console.log(item)
         item.addEventListener('click', (event) => {
             window.location.assign(`${origin}/~karrik/samma/detail.html?rid=${item.dataset.rid}`);
         })
