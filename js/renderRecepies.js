@@ -1,34 +1,38 @@
-const data = {
-    Riis: [
-        {
-            name: "Riis kanaga",
-            short_description: "Lihtne riisi roog",
-        },
-        {
-            name: "Riisi wok",
-            short_description: "Lihtne riisi woki roog roog",
-        },
-    ],
-};
+import { getAllRecipes } from "./data.js";
+
+const data = getAllRecipes()
 
 function renderCategory() {
     const categoryContainer = document.getElementById("category-container");
-    console.log(categoryContainer);
-    for (let [category, recepies] of Object.entries(data)) {
-        rendered = `<div class="category"><h3>${category}</h3><div class="category-list">${renderRecepies(recepies)}</div></div>`;
+    for (let [category, recipes] of Object.entries(data)) {
+        var rendered = `<div class="category"><h3>${category}</h3><div class="category-list">${renderRecipes(recipes)}</div></div>`;
         categoryContainer.innerHTML += rendered;
     }
 
+    addClickListeners()
     return;
 }
 
-function renderRecepies(recepies) {
-    rendered = ``;
-    for (let x of recepies) {
-        rendered += `<div class="category-item"><div class="image-placeholder">placeholder</div><p class="recepie-title">${x["name"]}</p><p class="recepie-description">${x["short_description"]}</p></div>`;
+function renderRecipes(recipes) {
+    var rendered = ``;
+    for (let x of recipes) {
+        rendered += `<div class="category-item" data-rid="${x.id}"><div class="image-placeholder">placeholder</div><p class="recepie-title">${x["name"]}</p><p class="recepie-description">${x["short_description"]}</p></div>`;
     }
     return rendered;
 }
 
-window.onload = renderCategory;
 console.log("renderer loaded");
+
+//click listener for receipe
+function addClickListeners() {
+    const origin = window.location.origin
+    const recipeCardElements = document.querySelectorAll("div.category-item");
+    recipeCardElements.forEach((item) => {
+        console.log(item)
+        item.addEventListener('click', (event) => {
+            window.location.replace(`${origin}/~karrik/samma/detail.html?rid=${item.dataset.rid}`);
+        })
+    });
+}
+
+window.onload = renderCategory;
