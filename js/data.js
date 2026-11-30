@@ -3,6 +3,7 @@ const data = {
         {
             "id": 1,
             "name": "Kana riisiga",
+            "image": "images/kana-riisiga.jpg",
             "short_description": "Lihtne ja valgurikas kanaroog riisiga.",
             "time": 25,
             "portions": 2,
@@ -25,6 +26,7 @@ const data = {
         {
             "id": 2,
             "name": "Koorepasta kanaga",
+            "image": "images/koorepasta kanaga.jpg",
             "short_description": "Kreemine pasta kanafileega.",
             "time": 25,
             "portions": 2,
@@ -49,6 +51,7 @@ const data = {
         {
             "id": 3,
             "name": "Makaronid hakklihaga",
+            "image": "images/makaronid hakklihaga.jpg",
             "short_description": "Soodne ja klassikaline makaroniroog.",
             "time": 25,
             "portions": 2,
@@ -70,6 +73,7 @@ const data = {
         {
             "id": 4,
             "name": "Hakkliha-kartulivorm",
+            "image": "images/Hakkliha-kartulivorm.jpg",
             "short_description": "Toitev ahjuvorm kartuli ja hakklihaga.",
             "time": 50,
             "portions": 2,
@@ -94,6 +98,7 @@ const data = {
         {
             "id": 5,
             "name": "Ahjulõhe kartuliga",
+            "image": "images/ahjulõhe kartulitega.jpg",
             "short_description": "Mahlane ahjulõhe keedukartuliga.",
             "time": 30,
             "portions": 2,
@@ -116,6 +121,7 @@ const data = {
         {
             "id": 6,
             "name": "Tuunikalapasta",
+            "image": "images/tuunikalapasta.jpg",
             "short_description": "Kiire ja soodne pasta tuunikalaga.",
             "time": 20,
             "portions": 2,
@@ -141,6 +147,7 @@ const data = {
         {
             "id": 7,
             "name": "Kalapulgad kartulipüreega",
+            "image": "images/kalapulgad kartulipüreega.jpg",
             "short_description": "Klassikalised kalapulgad kartulipüreega.",
             "time": 30,
             "portions": 2,
@@ -162,6 +169,7 @@ const data = {
         {
             "id": 8,
             "name": "Kalapulgatortilja",
+            "image": "images/kalapulgatortilja.jpg",
             "short_description": "Krõbedate kalapulkade ja värske salatiga tortilja.",
             "time": 20,
             "portions": 2,
@@ -186,6 +194,7 @@ const data = {
         {
             "id": 9,
             "name": "Omlett juustu ja singiga",
+            "image": "images/juustu, singi omlett.jpg",
             "short_description": "Lihtne ja valgurikas omlett.",
             "time": 15,
             "portions": 2,
@@ -208,6 +217,7 @@ const data = {
         {
             "id": 10,
             "name": "Praetud riis munaga",
+            "image": "images/riis munaga.jpg",
             "short_description": "Kiire ja soodne riisiroog muna ja köögiviljadega.",
             "time": 25,
             "portions": 2,
