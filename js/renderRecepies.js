@@ -1,7 +1,9 @@
 import { getAllRecipes } from "./data.js";
 
-const data = getAllRecipes()
+// saab kõik retseptid
+const data = getAllRecipes();
 
+// loob kategooriad
 function renderCategory() {
     const categoryContainer = document.getElementById("category-container");
     for (let [category, recipes] of Object.entries(data)) {
@@ -9,10 +11,11 @@ function renderCategory() {
         categoryContainer.innerHTML += rendered;
     }
 
-    addClickListeners()
+    addClickListeners();
     return;
 }
 
+// loob retsepti kaardi
 function renderRecipes(recipes) {
     var rendered = ``;
     for (let x of recipes) {
@@ -21,16 +24,14 @@ function renderRecipes(recipes) {
     return rendered;
 }
 
-console.log("renderer loaded");
-
-//click listener for receipe
+//lisab kuulaja ja suunab detail vaatesse klikil
 function addClickListeners() {
-    const origin = window.location.origin
+    const origin = window.location.origin;
     const recipeCardElements = document.querySelectorAll("div.category-item");
     recipeCardElements.forEach((item) => {
-        item.addEventListener('click', (event) => {
-            window.location.assign(`${origin}/~karrik/samma/detail.html?rid=${item.dataset.rid}`);
-        })
+        item.addEventListener("click", (event) => {
+            window.location.href = `detail.html?rid=${item.dataset.rid}`;
+        });
     });
 }
 

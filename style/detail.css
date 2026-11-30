@@ -1,6 +1,4 @@
-
 /* Retsepti detailvaate kujundus */
-
 .recipe-detail {
   max-width: 900px;
   margin: 40px auto;
@@ -12,7 +10,7 @@
   font-size: 32px;
 }
 
-.recipe-detail > p {
+.recipe-detail>p {
   line-height: 1.6;
 }
 
