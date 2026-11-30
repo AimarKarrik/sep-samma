@@ -9,8 +9,8 @@ Aimar Karrik, Ain August Talts, Kaur Jürgenson
 ### Tööde jaotus
 
 - Aimar - Retsepti list ja js
-- Ain - Detail vaade, retseptid
-- Kaur - Koduleht, retseptid
+- Ain - Detail vaade ja retseptid
+- Kaur - Koduleht ja retseptid
 
 Vajadusel aitasime ja jagasime tööd ka üksteise vahel
 
